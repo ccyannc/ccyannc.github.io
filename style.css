@@ -83,15 +83,7 @@ p { margin: 0 0 0.75rem; }
 
 .entries > li { margin-bottom: 2rem; }
 
-.company {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 0 1rem;
-}
-
-.place { color: var(--muted); font-size: 0.95rem; }
+.place { color: var(--muted); font-size: 0.95rem; margin-left: 0.5rem; }
 
 .role { margin-top: 0.25rem; }
 
@@ -105,16 +97,7 @@ p { margin: 0 0 0.75rem; }
   font-size: 1rem;
 }
 
-.entry-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 0 1rem;
-}
-
-.date { color: var(--muted); font-size: 0.95rem; font-style: italic; }
-
+.date { display: block; color: var(--muted); font-size: 0.95rem; font-style: italic; }
 
 /* resume page */
 body.wide { max-width: 56rem; }
